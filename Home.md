@@ -1,1 +1,1 @@
-Welcome to the cecog wiki!
+[http://www.cellcognition.org/](http://www.cellcognition.org/)
