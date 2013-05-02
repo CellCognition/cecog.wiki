@@ -60,11 +60,17 @@ git submodule update
 ```
 
 * edit paths to libraries in setup.py (if required)
-`python setup.py build`
+```
+python setup.py build
+```
 * Local installation into <install_path>
-`python setup.py install --prefix=<install_path> --install-data=<install_path>/share/cellcognition`
+```
+python setup.py install --prefix=<install_path> --install-data=<install_path>/share/cellcognition
+```
 * System installation
-`python setup.py install`
+```
+python setup.py install
+```
 
 
 
