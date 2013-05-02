@@ -2,11 +2,9 @@
 
 * get an github account
 * install git
-`sudo apt-get install git`
-
-`git config --global user.name "Your Name"`
-
-`git config --global user.email your_email@gmail.com`
+`sudo apt-get install git
+git config --global user.name "Your Name"
+git config --global user.email your_email@gmail.com`
 
 * generate add your ssh key
 `ssh-keygen -t dsa -C your_email@gmail.com`
