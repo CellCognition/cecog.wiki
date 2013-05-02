@@ -69,11 +69,12 @@ python setup.py build
 * Local installation into <install_path>
 ```
 python setup.py install --prefix=<install_path> --install-data=<install_path>/share/cellcognition
+PYTHONPATH=$PYTHONPATH:../lib CecogAnalyzer.py
 ```
 * System installation
 ```
 python setup.py install
+CecogAnalyzer.py
 ```
-
 
 
