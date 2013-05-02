@@ -31,10 +31,11 @@ sudo apt-get install libhdf5-serial-dev
 sudo apt-get install python-sklearn
 ```
 
-### vigra
+### VIGRA (>=1.8.0)
 ```
 sudo apt-get build-dep python-vigra
 git clone https://github.com/ukoethe/vigra.git
+cd vigra
 mkdir build
 cd build
 cmake ..
@@ -48,7 +49,7 @@ wget http://www.csie.ntu.edu.tw/~cjlin/libsvm/oldfiles/libsvm-2.89.zip
 unzip libsvm-2.89.zip
 cd libsvm-2.89/python
 python setup.py build
-sudo pytnon setup.py install
+sudo python setup.py install
 ```
 
 ## CellCognition
