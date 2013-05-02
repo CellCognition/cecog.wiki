@@ -23,6 +23,7 @@ git config --global user.email your_email@gmail.com`
 `sudo apt-get install python-qt4-dev`
 `sudo apt-get install pyqt4-dev-tools`
 `sudo apt-get install libhdf5-serial-dev`
+`sudo apt-get install python-sklearn`
 
 ### vigra
 `sudo apt-get build-dep python-vigra`
