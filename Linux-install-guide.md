@@ -1,19 +1,19 @@
 ## Prerequisites
 
-* get an github account
-* install git
+* get a github account
+* install and configure git
 ```
 sudo apt-get install git
 git config --global user.name "Your Name"
 git config --global user.email your_email@gmail.com
 ```
 
-* generate add your ssh key
+* generate and add your ssh key
 ```
 ssh-keygen -t dsa -C your_email@gmail.com`
 cat ~/.ssh/id_dsa.pub
 ```
-* copy&paste that output and add it as ssh key on github
+* copy&paste the output and add it as ssh key on github (personel account settings)
 * install cmake
 `sudo apt-get install cmake`
 
