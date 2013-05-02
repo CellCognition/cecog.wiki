@@ -15,7 +15,9 @@ cat ~/.ssh/id_dsa.pub
 ```
 * copy&paste the output and add it as ssh key on github (personel account settings)
 * install cmake
-`sudo apt-get install cmake`
+```
+sudo apt-get install cmake
+```
 
 ## Installing dependencies
 ```
