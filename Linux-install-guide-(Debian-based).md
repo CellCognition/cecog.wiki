@@ -62,7 +62,7 @@ git submodule init
 git submodule update
 ```
 
-* edit paths to libraries in setup.py (if required)
+* edit paths to libraries in setup.cfg (if required)
 ```
 python setup.py build
 ```
