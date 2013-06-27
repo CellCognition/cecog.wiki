@@ -61,6 +61,7 @@ cd cecog
 git submodule init
 git submodule update
 ```
+A source tarball including the battery package will be made available soon.
 
 * edit paths to libraries in setup.cfg (if required)
 ```
@@ -68,9 +69,11 @@ python setup.py build
 ```
 * Local installation into <install_path>
 ```
-python setup.py install --prefix=<install_path> --install-data=<install_path>/share/cellcognition
-PYTHONPATH=$PYTHONPATH:../lib CecogAnalyzer.py
+python setup.py install --prefix=<install_path>
+PYTHONPATH=$PYTHONPATH:<install_path>/lib/python<version>/site-packages/ CecogAnalyzer.py
 ```
+or add \<install_path\>/lib/python<version>/site-packages/ permanently to your environment
+
 * System installation
 ```
 python setup.py install
