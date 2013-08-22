@@ -45,6 +45,8 @@ make
 sudo make install
 ```
 
+You may export the ```LD_LIBRARY_PATH``` according to your installation prefix (e.g. /usr/local/lib) in your  .bashrc or use ```ldconfig``` to setup the path similarly.
+
 ### libsvm 2.89
 ```
 wget http://www.csie.ntu.edu.tw/~cjlin/libsvm/oldfiles/libsvm-2.89.zip
@@ -79,5 +81,4 @@ or add \<install_path\>/lib/python<version>/site-packages/ permanently to your e
 python setup.py install
 CecogAnalyzer.py
 ```
-
 
