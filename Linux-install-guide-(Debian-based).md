@@ -8,6 +8,11 @@ git config --global user.name "Your Name"
 git config --global user.email your_email@gmail.com
 ```
 
+# in a clean linux environment you may need to extend the library path
+```
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:"/usr/local/lib"
+```
+
 * generate and add your ssh key
 ```
 ssh-keygen -t dsa -C your_email@gmail.com`
@@ -65,7 +70,13 @@ git submodule update
 ```
 A source tarball including the battery package will be made available soon.
 
-* edit paths to libraries in setup.cfg (if required)
+* edit paths to libraries in setup.cfg for instance
+```
+include_dirs=/usr/local/include/
+library_dirs=/usr/local/lib/
+```
+
+* then execute
 ```
 python setup.py build
 ```
@@ -78,7 +89,6 @@ or add \<install_path\>/lib/python<version>/site-packages/ permanently to your e
 
 * System installation
 ```
-python setup.py install
+sudo python setup.py install
 CecogAnalyzer.py
 ```
-
