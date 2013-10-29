@@ -8,11 +8,6 @@ git config --global user.name "Your Name"
 git config --global user.email your_email@gmail.com
 ```
 
-# in a clean linux environment you may need to extend the library path
-```
-export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:"/usr/local/lib"
-```
-
 * generate and add your ssh key
 ```
 ssh-keygen -t dsa -C your_email@gmail.com`
@@ -41,7 +36,10 @@ make
 sudo make install
 ```
 
-You may export the ```LD_LIBRARY_PATH``` according to your installation prefix (e.g. /usr/local/lib) in your  .bashrc or use ```ldconfig``` to setup the path similarly.
+You may extend the ```LD_LIBRARY_PATH``` according to your installation prefix (e.g. /usr/local/lib) in your  .bashrc or use ```ldconfig``` to setup the path similarly. Or set it manually by e.g.
+```
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:"/usr/local/lib"
+```
 
 ### libsvm 2.89
 ```
