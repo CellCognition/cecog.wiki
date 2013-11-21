@@ -1,1 +1,3 @@
-# Windows install guide (from source)
+# Prerequisites
+
+having problems with Visual Studio 2013... Yet, I want to write the guide for this new Compiler... 
