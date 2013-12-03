@@ -1,9 +1,9 @@
 Mac OSX comes with its own "Accelerate.Framework" (Accelerate and vecLib). Numpy is linked against those libraries to perform linear algebra operations in parallel, although it does not depend on them. Unfortunately the native OSX Accelerate.Framework breaks the python multiprocessing in combination with numpy. The child processes will segfault almost every time if a method from the numpy.linalg package is used.
 
-To overcome the problem one can use a different parallisation library. This guide describes how to install atlas and link numpy against it. 
+To overcome this problem one can use a different parallelization library. This guide describes how to install ATLAS and link numpy against it. 
 
-#### Prequisites
-* The user has appropriate knowledge in compiling software. For details we refer original websites.   
+#### Prerequisites
+* The user has appropriate knowledge in compiling software. For details we refer to the original websites.  
 * http://docs.scipy.org/doc/numpy/user/install.html/   
 * http://math-atlas.sourceforge.net/atlas_install/   
 
