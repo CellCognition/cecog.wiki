@@ -26,13 +26,14 @@ then as root (or use ```sudo```):
 make install
 ```
 
-2. Go to the numpy directory, open the file site.cfg.example and uncomment and edit the lines accordingly
+2. Go to the numpy directory, open the file ```site.cfg.example``` and uncomment and edit the lines accordingly
 ```
 [atlas]
 library_dirs = <atlas/prefix>lib
 include_dirs = <atlas/prefix>/include
 ```
 3. Save the file as ```site.cfg```
-finally as root (or use ```sudo```):
+finally as root (or use ```sudo``` ):
 ```
 python setup.py install 
+```
