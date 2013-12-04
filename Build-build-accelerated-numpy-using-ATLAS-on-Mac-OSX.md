@@ -32,7 +32,13 @@ make install
 library_dirs = <atlas/prefix>lib
 include_dirs = <atlas/prefix>/include
 ```
-3. Save the file as ```site.cfg```
+
+3. Build the package
+```
+python setup.py build
+```
+
+4. Save the file as ```site.cfg```
 finally as root (or use ```sudo``` ):
 ```
 python setup.py install 
