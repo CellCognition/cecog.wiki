@@ -20,8 +20,6 @@
  * ipython-1.1.0.win-amd64-py2.7.exe
  * lxml-3.2.3.win-amd64-py2.7.exe
  * matplotlib-1.3.1.win-amd64-py2.7.exe
-
- * opencv-python-2.4.6.win-amd64-py2.7.exe
  * pandas-0.12.0.win-amd64-py2.7.exe
  * pip-1.4.1.win-amd64-py2.7.exe
  * py2exe-0.6.10dev.win-amd64-py2.7.exe
