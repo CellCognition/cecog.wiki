@@ -1,5 +1,4 @@
 ## Prerequisites
-
 * Get Microsoft Visual Studio 2013 for Desktop
  * Download it from [msdn.microsoft.com/vstudio/](msdn.microsoft.com/vstudio/)
  * You have to get an Microsoft account (it's free)
@@ -59,11 +58,11 @@
  * `nmake`
  * `nmake install`
 
-## Install CellCognition
+## Install CellCognition C++ extensions
 * Get CellCognition sources and put it into the folder "cellcognition" by
  * `git clone https://github.com/CellCognition/cecog.git cellcognition`
  * `cd cellcognition`
- * Get battery package py
+ * Get battery package 
  * `git submodule init`
  * `git submodule update`
 * Build C++ extensions (on master)
@@ -80,7 +79,14 @@ libraries=boost_python-vc120-mt-1_42
 ```
  * if not, change it accordingly
  * Run `python setup_windows.py build_ext --inplace --plat-name=win-ia64`
+* Build C++ extensions (on 1.4.x)
+ * `cd ceclog/csrc/src/wrapper
+ * `mkdir build`
+ * `cmake -DCMAKE_BUILD_TYPE=Release -DDEPENDENCY_SEARCH_PREFIX="C:\vigra_depend_x64;C:\Program Files\vigra" -G "NMake Makefiles" ..
+ * `nmake`
+ * `nmake install`
 
+## Done :) 
 
 
  
