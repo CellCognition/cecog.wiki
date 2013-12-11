@@ -1,3 +1,5 @@
 # Prerequisites
 
-having problems with Visual Studio 2013... Yet, I want to write the guide for this new Compiler... 
+* get Microsoft Visual Studio 2013 for Desktop
+** Download it from msdn.microsoft.com/vstudio/
+** You have to get an Microsoft account, it's free
