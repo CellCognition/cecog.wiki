@@ -86,6 +86,11 @@ libraries=boost_python-vc120-mt-1_42
  * `cmake -DCMAKE_BUILD_TYPE=Release -DDEPENDENCY_SEARCH_PREFIX="C:\vigra_depend_x64;C:\Program Files\vigra" -G "NMake Makefiles" ..
  * `nmake`
  * `nmake install`
+* Start the CecogAnalyszer GUI
+ * Add "cellcognition/pysrc" to the `PYTHONPATH` environment variable
+ * on master branch `cd cellcognition/apps/CecogAnalyzer` 
+ * on 1.4.x branch `cd cellcognition/scripts/CecogAnalyzer`
+ * `python CecogAnalyzer.py`
 
 ## Done :) 
 
