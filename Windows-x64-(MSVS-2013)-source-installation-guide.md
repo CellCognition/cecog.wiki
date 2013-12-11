@@ -37,10 +37,13 @@
 * Install libsvm
  * Download [libsvm 2.89](http://www.csie.ntu.edu.tw/~cjlin/libsvm/oldfiles/libsvm-2.89.zip)
  * Unzip it to folder <libsvm-src>
- * Open an "VS2013 x64 Cross Tools Command Prompt" command shell from Visual Studio Tools (right click, Run as Administrator"
+ * Open an "VS2013 x64 Cross Tools Command Prompt" command shell from Visual Studio Tools (right click and "Run as Administrator"
  * Set environment variable `set VS90COMNTOOLS=%VS120COMNTOOLS%`
  * `cd <libsvm-src>\python`
  * `python setup.py build`
  * `python setup.py install`
+ * Leave this shell open, we will need it later
+
+
  
  
