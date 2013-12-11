@@ -50,6 +50,7 @@
 
 ## Install vigra
 * Get vigra sources (as forked from CellCognition)
+ * Get vigra sources and put it into the folder "vigra-cecog" by
  * `git clone https://github.com/CellCognition/vigra.git vigra-cecog`
 
 
