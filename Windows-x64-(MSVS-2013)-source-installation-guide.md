@@ -9,7 +9,7 @@ The current version of Microsoft Visual Studio (i.e. 2013) comes with a 64bit cr
  * Install it
 
 * Get cmake 
- * Download it from [cmake webpage](http://www.cmake.org/cmake/resources/software.html)
+ * Download version >=2.8 binary 32bit from [cmake webpage](http://www.cmake.org/cmake/resources/software.html)
  * Install it and put the cmake path into you `PATH` environment (one step in the installer)
  * Tip: [Rapid Environment Editor](http://www.rapidee.com/en/about) is a good Windows tool to edit envirnoment variables (be sure to start in "as administrator"
 
