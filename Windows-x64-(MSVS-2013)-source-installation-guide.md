@@ -70,8 +70,7 @@
  * Open the "VS2013 x64 Cross Tools Command Prompt" shell again
  * `cd cellcognition`
  * copy setup.cfg.in setup.cfg
- * Edit setup.cfg, the first section should read line:
- *
+ * Edit setup.cfg, the first section should read like this:
 ```
 [build_ext]
 include_dirs="c:/vigra_depend_x64/include";"C:/Program Files/vigra/include"
