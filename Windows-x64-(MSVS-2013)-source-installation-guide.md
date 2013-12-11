@@ -33,3 +33,14 @@
  * scikit-learn-0.14.1.win-amd64-py2.7.exe
  * scipy-0.14.1.win-amd64-py2.7.exe
  * setuptools-1.1.6.win-amd64-py2.7.exe
+
+* Install libsvm
+ * Download [libsvm 2.89](http://www.csie.ntu.edu.tw/~cjlin/libsvm/oldfiles/libsvm-2.89.zip)
+ * Unzip it to folder <libsvm-src>
+ * Open an "VS2013 x64 Cross Tools Command Prompt" command shell from Visual Studio Tools (right click, Run as Administrator"
+ * Set environment variable `set VS90COMNTOOLS=%VS120COMNTOOLS%`
+ * cd <libsvm-src>\python
+ * python setup.py build
+ * python setup.py install
+ 
+ 
