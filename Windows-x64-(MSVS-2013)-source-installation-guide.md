@@ -59,6 +59,20 @@
  * `nmake`
  * `nmake install`
 
+## Install CellCognition
+* Get CellCognition sources and put it into the folder "cellcognition" by
+ * `git clone https://github.com/CellCognition/cecog.git cellcognition`
+ * `cd cellcognition`
+ * Get battery package py
+ * `git submodule init`
+ * `git submodule update`
+* Build C++ extensions (on master)
+ * Open the "VS2013 x64 Cross Tools Command Prompt" shell again
+ * `cd cellcognition`
+ * copy setup.cfg.in setup.cfg
+ * Change
+ * 
+
 
 
  
