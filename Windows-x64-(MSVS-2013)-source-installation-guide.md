@@ -5,7 +5,7 @@
  * Install it
 
 * Get cmake 
- * Download it from [cmake webpage][http://www.cmake.org/cmake/resources/software.html](http://www.cmake.org/cmake/resources/software.html)
+ * Download it from [cmake webpage](http://www.cmake.org/cmake/resources/software.html)(http://www.cmake.org/cmake/resources/software.html)
  * Install it and put the cmake path into you `PATH` environment (one step in the installer)
 
 * Get msys-git
