@@ -7,7 +7,11 @@
 
 * Get cmake 
  * Download it from [http://www.cmake.org/cmake/resources/software.html](http://www.cmake.org/cmake/resources/software.html)
- * Install it and put the cmake path into you PATH environment (one step in the installer)
+ * Install it and put the cmake path into you `PATH` environment (one step in the installer)
+
+* Get msys-git
+ * Downlaod it Windows installer from [google-code](https://code.google.com/p/msysgit/downloads/list)
+ * Install it. Also make sure that the `git` command resides in your `PATH` environment
 
 * Download pre-build binaries and header files
  * Download it from [CellCognition](http://data.cellcognition.org/share/vigra_depend_x64.zip)
@@ -34,7 +38,7 @@
  * scipy-0.14.1.win-amd64-py2.7.exe
  * setuptools-1.1.6.win-amd64-py2.7.exe
 
-* Install libsvm
+## Install libsvm 2.89
  * Download [libsvm 2.89](http://www.csie.ntu.edu.tw/~cjlin/libsvm/oldfiles/libsvm-2.89.zip)
  * Unzip it to folder <libsvm-src>
  * Open an "VS2013 x64 Cross Tools Command Prompt" command shell from Visual Studio Tools (right click and "Run as Administrator"
@@ -43,6 +47,11 @@
  * `python setup.py build`
  * `python setup.py install`
  * Leave this shell open, we will need it later
+
+## Install vigra
+* Get vigra sources (as forked from CellCognition)
+ * `git clone https://github.com/CellCognition/vigra.git vigra-cecog`
+
 
 
  
