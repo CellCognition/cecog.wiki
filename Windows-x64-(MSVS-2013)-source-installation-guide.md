@@ -52,6 +52,12 @@
 * Get vigra sources (as forked from CellCognition)
  * Get vigra sources and put it into the folder "vigra-cecog" by
  * `git clone https://github.com/CellCognition/vigra.git vigra-cecog`
+ * Open the "VS2013 x64 Cross Tools Command Prompt" shell again
+ * `cd vigra-cecog`
+ * `mkdir build`
+ * `cmake -DCMAKE_BUILD_TYPE=Release -DDEPENDENCY_SEARCH_PREFIX="C:\vigra_depend_x64" -G "NMake Makefiles" ..`
+ * `nmake`
+ * `nmake install`
 
 
 
