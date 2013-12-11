@@ -70,8 +70,11 @@
  * Open the "VS2013 x64 Cross Tools Command Prompt" shell again
  * `cd cellcognition`
  * copy setup.cfg.in setup.cfg
- * Change
- * 
+ * Edit setup.cfg, the first section should read line:
+ * ```[build_ext]
+include_dirs="c:/vigra_depend_x64/include";"C:/Program Files/vigra/include"
+library_dirs="c:/vigra_depend_x64/lib";"C:/Program Files/vigra/lib"
+libraries=boost_python-vc120-mt-1_42```
 
 
 
