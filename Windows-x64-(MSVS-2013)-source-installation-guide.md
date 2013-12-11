@@ -78,6 +78,8 @@ include_dirs="c:/vigra_depend_x64/include";"C:/Program Files/vigra/include"
 library_dirs="c:/vigra_depend_x64/lib";"C:/Program Files/vigra/lib"
 libraries=boost_python-vc120-mt-1_42
 ```
+ * if not, change it accordingly
+ * Run `python setup_windows.py build_ext --inplace --plat-name=win-ia64`
 
 
 
