@@ -1,3 +1,7 @@
+The installtion on Windows is a bit tricky, because of two reasons. First, Python 2.7 64bit is compiled and linked against an older version of Microsoft Visual Studio Professional (which costs money) and CellCognition has C++ dependencies such as VIGRA. To make it as easy as possible, we pre-compiled hdf5, libpng, libtiff, libjpeg, zlib, szip, and boost-python and made their x64 libs, dlls and headers available for download. Now, only VIGRA, libsvm and CellCogniton's own C++ extensions have to be compiled.
+
+The current version of Microsoft Visual Studio (i.e. 2013) comes with a 64bit cross compiler. It's free. The Windows SDK / Professional version is no longer needed.
+ 
 ## Prerequisites
 * Get Microsoft Visual Studio 2013 for Desktop
  * Download it from [msdn.microsoft.com/vstudio/](http://msdn.microsoft.com/vstudio/)
