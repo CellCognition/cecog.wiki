@@ -55,6 +55,7 @@
  * Open the "VS2013 x64 Cross Tools Command Prompt" shell again
  * `cd vigra-cecog`
  * `mkdir build`
+ * `cd build`
  * `cmake -DCMAKE_BUILD_TYPE=Release -DDEPENDENCY_SEARCH_PREFIX="C:\vigra_depend_x64" -G "NMake Makefiles" ..`
  * `nmake`
  * `nmake install`
@@ -82,6 +83,7 @@ libraries=boost_python-vc120-mt-1_42
 * Build C++ extensions (on 1.4.x)
  * `cd ceclog/csrc/src/wrapper
  * `mkdir build`
+ * `cd build`
  * `cmake -DCMAKE_BUILD_TYPE=Release -DDEPENDENCY_SEARCH_PREFIX="C:\vigra_depend_x64;C:\Program Files\vigra" -G "NMake Makefiles" ..
  * `nmake`
  * `nmake install`
