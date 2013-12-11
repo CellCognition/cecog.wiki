@@ -91,7 +91,7 @@ libraries=boost_python-vc120-mt-1_42
  * on master branch `cd cellcognition/apps/CecogAnalyzer` 
  * on 1.4.x branch `cd cellcognition/scripts/CecogAnalyzer`
  * `python CecogAnalyzer.py`
-
+* Or use an integrated development environment such as Eclipse with the PyDev and EGit extension
 ## Done :) 
 
 
