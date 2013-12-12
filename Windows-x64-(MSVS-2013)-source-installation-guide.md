@@ -106,6 +106,7 @@ libraries=boost_python-vc120-mt-1_42
  * `nmake`
  * `nmake install`
 
+## Prepare CellCognition Analyzer GUI 
 * Build CellCognition resource file 
  * in master branch
   * cd `cellcogniton`
