@@ -22,6 +22,7 @@ The current version of Microsoft Visual Studio (i.e. 2013) comes with a 64bit cr
  * Unzip it into c:\vigra_depend_x64
 
 * Get [Python 2.7.6 Windows X86-64 Installer](http://www.python.org/getit/)
+ * Also make sure that `c:\Python27` is in our `PATH` environment variable.
 * Download and install packages from [Christoph Gohlke's webpage](http://www.lfd.uci.edu/~gohlke/). Christoph Gohlke's packages usually work nicely together, so it's okay to get also newer versions (as available for download there)
  * numpy-MKL-1.7.1.win-amd64-py2.7.exe
  * h5py-2.2.0.win-amd64-py2.7.exe
