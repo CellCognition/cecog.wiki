@@ -113,7 +113,7 @@ libraries=boost_python-vc120-mt-1_42
   * python setup_windows.py pyrcc 
  * in 1.4.x branch
   * `cd cellcogniton\apps\CecogAnalyzer` 
-  * Run `pyrcc4 recou.qrc -o recource.py`  
+  * Run `pyrcc4 resource.qrc -o recource.py`  
 
 * Start the CecogAnalyszer GUI in branch 1.4.x
  * Add "cellcognition/pysrc" to the `PYTHONPATH` environment variable
