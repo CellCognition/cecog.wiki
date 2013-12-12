@@ -97,6 +97,12 @@ libraries=boost_python-vc120-mt-1_42
  * `nmake`
  * `nmake install`
 
+* Build CellCognition resource file 
+ * cd `cellcogniton`
+ * Run `pyrcc4 cecog.qrc -o pysrc\cecog\cecog_rc.py` (in master brnach)
+ * `cd cellcogniton\apps\CecogAnalyzer` 
+ * Run `pyrcc4 cecog.qrc -o recource.py`  (in 1.4.x branch)
+
 * Start the CecogAnalyszer GUI in branch 1.4.x
  * Add "cellcognition/pysrc" to the `PYTHONPATH` environment variable
  * on master branch `cd cellcognition/apps/CecogAnalyzer` 
