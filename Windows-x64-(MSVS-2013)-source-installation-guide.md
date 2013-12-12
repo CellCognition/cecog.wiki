@@ -46,6 +46,15 @@ The current version of Microsoft Visual Studio (i.e. 2013) comes with a 64bit cr
  * setuptools-1.1.6.win-amd64-py2.7.exe
  * six-1.4.1.win-amd64-py2.7.exepy
 
+## Github
+* Get github account
+ * generate and add your ssh key
+```
+ssh-keygen -t dsa -C your_email@gmail.com`
+cat ~/.ssh/id_dsa.pub
+```
+ * copy&paste the output and add it as ssh key on github (personel account settings)
+
 ## Install libsvm 2.89
  * Download [libsvm 2.89](http://www.csie.ntu.edu.tw/~cjlin/libsvm/oldfiles/libsvm-2.89.zip)
  * Unzip it to folder `<libsvm-src>`
