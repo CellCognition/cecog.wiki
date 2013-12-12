@@ -5,8 +5,8 @@ The current version of Microsoft Visual Studio (i.e. 2013) comes with a 64bit cr
 ## Prerequisites
 * Get Microsoft Visual Studio 2013 for Desktop
  * Download it from [msdn.microsoft.com/vstudio/](http://msdn.microsoft.com/vstudio/)
- * You have to get an Microsoft account (it's free)
- * Install it
+ * You have to get an Microsoft account... (but anyway, it's free)
+ * Install it (you will have to restart your machine)
 
 * Get cmake 
  * Download version >=2.8 binary 32bit from [cmake webpage](http://www.cmake.org/cmake/resources/software.html)
