@@ -75,7 +75,7 @@ The current version of Microsoft Visual Studio (i.e. 2013) comes with a 64bit cr
 * Build C++ extensions (on master)
  * Open the "VS2013 x64 Cross Tools Command Prompt" shell again
  * `cd cellcognition`
- * copy setup.cfg.in setup.cfg
+ * `copy setup.cfg.in setup.cfg`
  * Edit setup.cfg, the first section should read like this:
 ```
 [build_ext]
@@ -92,10 +92,11 @@ libraries=boost_python-vc120-mt-1_42
  * `cmake -DCMAKE_BUILD_TYPE=Release -DDEPENDENCY_SEARCH_PREFIX="C:\vigra_depend_x64;C:\Program Files\vigra" -G "NMake Makefiles" ..
  * `nmake`
  * `nmake install`
-* Start the CecogAnalyszer GUI
+
+* Start the CecogAnalyszer GUI in branch 1.4.x
  * Add "cellcognition/pysrc" to the `PYTHONPATH` environment variable
  * on master branch `cd cellcognition/apps/CecogAnalyzer` 
- * on 1.4.x branch `cd cellcognition/scripts/CecogAnalyzer`
+ * on 1.4.x branch `cd cellcognition/scripts/`
  * `python CecogAnalyzer.py`
 * Or use an integrated development environment such as Eclipse with the PyDev and EGit extension
 
