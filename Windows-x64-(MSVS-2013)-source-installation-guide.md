@@ -37,12 +37,14 @@ The current version of Microsoft Visual Studio (i.e. 2013) comes with a 64bit cr
  * PyOpenGL-3.0.2.win-amd64-py2.7.exe
  * pyparsing-2.0.1.win-amd64-py2.7.exe
  * PyQt-Py2.7-x64-gpl-4.9.6-1.exe
+  * Add installation path to `PATH` (usually `C:\Python27\Lib\site-packages\PyQt4`)
  * pyreadline-2.0.win-amd64-py2.7.exe
  * python-dateutil-1.5.win-amd64-py2.7.exe
  * qimage2ndarray-1.2.win-amd64-py2.7 (2).exe
  * scikit-learn-0.14.1.win-amd64-py2.7.exe
  * scipy-0.14.1.win-amd64-py2.7.exe
  * setuptools-1.1.6.win-amd64-py2.7.exe
+ * six-1.4.1.win-amd64-py2.7.exepy
 
 ## Install libsvm 2.89
  * Download [libsvm 2.89](http://www.csie.ntu.edu.tw/~cjlin/libsvm/oldfiles/libsvm-2.89.zip)
@@ -65,6 +67,7 @@ The current version of Microsoft Visual Studio (i.e. 2013) comes with a 64bit cr
  * `cmake -DCMAKE_BUILD_TYPE=Release -DDEPENDENCY_SEARCH_PREFIX="C:\vigra_depend_x64" -G "NMake Makefiles" ..`
  * `nmake`
  * `nmake install`
+ * Add `C;\Program Files\vigra\bin` to your `PATH`
 
 ## Install CellCognition C++ extensions
 * Get CellCognition sources and put it into the folder "cellcognition" by
