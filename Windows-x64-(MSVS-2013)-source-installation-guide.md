@@ -11,7 +11,6 @@ The current version of Microsoft Visual Studio (i.e. 2013) comes with a 64bit cr
 * Get cmake 
  * Download version >=2.8 binary 32bit from [cmake webpage](http://www.cmake.org/cmake/resources/software.html)
  * Install it and put the cmake path into you `PATH` environment (one step in the installer)
- * Tip: [Rapid Environment Editor](http://www.rapidee.com/en/about) is a good Windows tool to edit envirnoment variables (be sure to start in "as administrator"
 
 * Get msys-git
  * Downlaod it Windows installer from [google-code](https://code.google.com/p/msysgit/downloads/list)
@@ -19,7 +18,9 @@ The current version of Microsoft Visual Studio (i.e. 2013) comes with a 64bit cr
 
 * Download pre-build binaries and header files
  * Download it from [CellCognition](http://data.cellcognition.org/share/vigra_depend_x64.zip)
- * Unzip it into c:\vigra_depend_x64
+ * Unzip it into `c:\vigra_depend_x64`
+ * Add `c:\vigra_depend_x64\bin` to your `PATH` environment variable
+ * Tip: [Rapid Environment Editor](http://www.rapidee.com/en/about) is a good Windows tool to edit envirnoment variables (be sure to start in "as administrator"
 
 * Get [Python 2.7.6 Windows X86-64 Installer](http://www.python.org/getit/)
  * Also make sure that `c:\Python27` is in our `PATH` environment variable.
