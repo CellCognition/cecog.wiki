@@ -44,9 +44,9 @@ The current version of Microsoft Visual Studio (i.e. 2013) comes with a 64bit cr
 
 ## Install libsvm 2.89
  * Download [libsvm 2.89](http://www.csie.ntu.edu.tw/~cjlin/libsvm/oldfiles/libsvm-2.89.zip)
- * Unzip it to folder <libsvm-src>
+ * Unzip it to folder `<libsvm-src>`
  * Open an "VS2013 x64 Cross Tools Command Prompt" command shell from Visual Studio Tools (right click and "Run as Administrator"
- * Set environment variable `set VS90COMNTOOLS=%VS120COMNTOOLS%`
+ * Set environment variable `set VS90COMNTOOLS=%VS120COMNTOOLS%`. This is, because the installed python was compiled with Visual Studio 9.0 and automatically searches for this compiler, when building extensions.
  * `cd <libsvm-src>\python`
  * `python setup.py build`
  * `python setup.py install`
