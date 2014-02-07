@@ -98,6 +98,7 @@ libraries=boost_python-vc120-mt-1_42
 ```
  * if not, change it accordingly
  * Run `python setup_windows.py build_ext --inplace --plat-name=win-ia64`
+
 * Build C++ extensions (on 1.4.x)
  * `cd ceclog/csrc/src/wrapper
  * `mkdir build`
