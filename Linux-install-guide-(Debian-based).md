@@ -21,8 +21,9 @@ sudo apt-get install cmake
 
 ## Installing dependencies
 ```
-sudo apt-get install python-h5py python-scipy python-qt4 python-matplotlib python-drmaa python-pyamf python-qt4-dev pyqt4-dev-tools libhdf5-serial-dev python-sklearn python-pandas ipython
+sudo apt-get install python-h5py python-scipy python-qt4 python-matplotlib python-drmaa python-pyamf python-qt4-dev pyqt4-dev-tools libhdf5-serial-dev python-sklearn python-pandas ipython python-setuptools
 ```
+Note, that on Ubuntu >= 14 the package python-pyamf is no longer available, but you can download a .deb package from the web
 
 ### VIGRA (>=1.8.0)
 ```
@@ -39,6 +40,14 @@ sudo make install
 You may extend the ```LD_LIBRARY_PATH``` according to your installation prefix (e.g. /usr/local/lib) in your  .bashrc or use ```ldconfig``` to setup the path similarly. Or set it manually by e.g.
 ```
 export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:"/usr/local/lib"
+```
+
+### qimage2ndarray
+```
+git clone https://github.com/hmeine/qimage2ndarray.git
+cd qimage2ndarray
+python setup.py build
+sudo python setup.py install
 ```
 
 ### libsvm 2.89
