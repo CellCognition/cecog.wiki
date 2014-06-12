@@ -21,7 +21,7 @@ sudo apt-get install cmake
 
 ## Installing dependencies
 ```
-sudo apt-get install python-h5py python-scipy python-qt4 python-matplotlib python-drmaa python-pyamf python-qt4-dev pyqt4-dev-tools libhdf5-serial-dev python-sklearn
+sudo apt-get install python-h5py python-scipy python-qt4 python-matplotlib python-drmaa python-pyamf python-qt4-dev pyqt4-dev-tools libhdf5-serial-dev python-sklearn python-pandas ipython
 ```
 
 ### VIGRA (>=1.8.0)
