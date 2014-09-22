@@ -17,7 +17,7 @@ The current version of Microsoft Visual Studio (i.e. 2013) comes with a 64bit cr
  * Install it. Also make sure that the `git` command resides in your `PATH` environment
 
 * Download pre-build binaries and header files
- * Download it from [CellCognition](http://data.cellcognition.org/share/vigra_depend_x64.zip)
+ * Download it from [CellCognition](http://gerlichlab.imba.oeaw.ac.at/data/misc/vigra_depend_x64.zip)
  * Unzip it into `c:\vigra_depend_x64`
  * Add `c:\vigra_depend_x64\bin` to your `PATH` environment variable
  * Tip: [Rapid Environment Editor](http://www.rapidee.com/en/about) is a good Windows tool to edit envirnoment variables (be sure to start in "as administrator"
