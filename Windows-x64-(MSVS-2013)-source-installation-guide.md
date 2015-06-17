@@ -99,27 +99,15 @@ libraries=boost_python-vc120-mt-1_42
  * if not, change it accordingly
  * Run `python setup_windows.py build_ext --inplace --plat-name=win-ia64`
 
-* Build C++ extensions (on 1.4.x)
- * `cd ceclog/csrc/src/wrapper
- * `mkdir build`
- * `cd build`
- * `cmake -DCMAKE_BUILD_TYPE=Release -DDEPENDENCY_SEARCH_PREFIX="C:\vigra_depend_x64;C:\Program Files\vigra" -G "NMake Makefiles" ..
- * `nmake`
- * `nmake install`
-
 ## Prepare CellCognition Analyzer GUI 
 * Build CellCognition resource file 
  * in master branch
   * cd `cellcogniton`
-  * python setup_windows.py pyrcc 
- * in 1.4.x branch
-  * `cd cellcogniton\apps\CecogAnalyzer` 
-  * Run `pyrcc4 resource.qrc -o recource.py`  
+  * `python setup_windows.py pyrcc` 
 
-* Start the CecogAnalyszer GUI in branch 1.4.x
- * Add "cellcognition/pysrc" to the `PYTHONPATH` environment variable
- * on master branch `cd cellcognition/apps/CecogAnalyzer` 
- * on 1.4.x branch `cd cellcognition/scripts/`
+
+* Start the CecogAnalyszer GUI in branch master
+ * `cd cellcognition/scripts/`
  * `python CecogAnalyzer.py`
 * Or use an integrated development environment such as Eclipse with the PyDev and EGit extension
 
