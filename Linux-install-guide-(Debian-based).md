@@ -21,7 +21,10 @@ sudo apt-get install cmake
 
 ## Installing dependencies
 ```
-sudo apt-get install python-h5py python-scipy python-qt5 python-matplotlib python-drmaa python-pyamf python-qt5-dev pyqt5-dev-tools libhdf5-serial-dev python-sklearn python-pandas ipython python-setuptools
+sudo apt-get install python-h5py python-scipy python-qt5 \ 
+python-matplotlib python-drmaa python-pyamf python-qt5-dev \
+pyqt5-dev-tools libhdf5-serial-dev python-sklearn \
+python-pandas ipython python-setuptools
 ```
 Note, that on Ubuntu >= 14 the package python-pyamf is no longer available, but you can download a .deb package from the web
 
