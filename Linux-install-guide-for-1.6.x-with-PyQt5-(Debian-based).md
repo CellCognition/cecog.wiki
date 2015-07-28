@@ -8,7 +8,7 @@ git config --global user.name "Your Name"
 git config --global user.email your_email@gmail.com
 ```
 
-* generate and add your ssh key
+* generate and add your ssh key (if ssh key not registered at github, this will lead to error messages with using git later)
 ```
 ssh-keygen -t dsa -C your_email@gmail.com`
 cat ~/.ssh/id_dsa.pub
