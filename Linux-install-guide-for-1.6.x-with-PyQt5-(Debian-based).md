@@ -28,6 +28,8 @@ python-pandas ipython python-setuptools python-pip
 ```
 Note, that on Ubuntu >= 14 the package python-pyamf is no longer available, but you can download a .deb package from the web
 
+Note, that if you also have a Qt4 installation, you might need to modify `/usr/lib/x86_64-linux-gnu/qt-default/qtchooser/default.conf` to link it to qt5 rather than qt4
+
 ### VIGRA (>=1.8.0)
 ```
 sudo apt-get build-dep python-vigra
