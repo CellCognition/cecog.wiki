@@ -103,7 +103,8 @@ libraries=boost_python-vc120-mt-1_42
 * Build CellCognition resource file 
  * in master branch
   * cd `cellcogniton`
-  * `python setup_windows.py pyrcc` 
+  * `python setup_windows.py build_rcc` 
+  * `python setup_windows.py build_help`
 
 
 * Start the CecogAnalyszer GUI in branch master
